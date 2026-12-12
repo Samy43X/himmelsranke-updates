@@ -1,0 +1,99 @@
+{
+  "aktualisiert": "2026-12-12T19:58",
+  "prs": [
+    {
+      "id": 27,
+      "titel": "HR-37 Social-Media-Timer: Mitteilungen beim Limit, neues Symbol",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/27",
+      "art": "code",
+      "status": "offen",
+      "erstellt": "2026-12-12T19:57",
+      "apk": "PR-27.apk",
+      "testanfrage": "Timer öffnen (neues Symbol: Handy mit Stoppuhr), Mitteilungen erlauben, Erinnerung 5 Minuten vorher einschalten und ein Limit knapp über deiner heutigen Insta-Zeit setzen (Senken gilt sofort). Dann in Instagram bleiben: 5 Minuten vorher und beim Limit sollte je eine Mitteilung kommen.",
+      "size": 24336096,
+      "sha256": "f6034385c9683a9b6952008c5ae67f16798b2a8dc3c8af8443bc28b62af79dbc",
+      "stand": "2026-12-12T19:58"
+    },
+    {
+      "id": 26,
+      "titel": "HR-36 Social-Media-Timer statt Meditation",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/26",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-12T19:38",
+      "apk": null,
+      "testanfrage": "Tippe auf die Sonne über dem Menüknopf: Limit wählen, Timer starten und prüfen, ob Sonne, Ring und Restminuten zu deiner Insta-Zeit passen. Am Tag danach (nach 3 Uhr) sollte für einen Tag im Limit ein Sonnenstrahl kommen.",
+      "size": 24309501,
+      "sha256": "57ba3a2041db837e305a10d80d716b5f455c079e6b6055c734acb6f1e72b2529",
+      "stand": "2026-12-12T19:39",
+      "erledigt": "2026-12-12T19:51"
+    },
+    {
+      "id": 25,
+      "titel": "HR-35 Clean Code und Fehlerprüfung (5 Prüfer, Mehrheitsentscheid)",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/25",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-10T19:59",
+      "apk": null,
+      "testanfrage": "Meditation starten und beenden (Melodie soll weich überblenden), im Journal die Blumen-Mana-Zahl prüfen, ein Foto in ein Blatt kleben und verzieren, Marktseite Blümchen ansehen. Sonst sollte alles wie bisher laufen.",
+      "size": 24293484,
+      "sha256": "e52d45ee491cbda600e6fbb39129320b819496825e40ed8ca08ca2573093a75f",
+      "stand": "2026-12-10T20:00",
+      "erledigt": "2026-12-10T22:01"
+    },
+    {
+      "id": 24,
+      "titel": "PR-Wächter ohne aufblitzendes Konsolenfenster",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/24",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-08T19:39",
+      "apk": null,
+      "testanfrage": "Nach dem Merge ein paar Minuten am PC arbeiten: Alle 5 Minuten sollte kein Konsolenfenster mehr kurz aufblitzen. Im Log %LOCALAPPDATA%\\Himmelsranke\\pr_waechter.log sollten keine neuen Fehler stehen.",
+      "erledigt": "2026-12-08T20:01"
+    },
+    {
+      "id": 23,
+      "titel": "HR-34 Wochenziele fest: 35 Aufgaben, max. 14 h Social Media, 7 Tage 2 Liter",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/23",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-08T09:16",
+      "apk": null,
+      "testanfrage": "Journal > Wochen öffnen: Die Ziele zeigen 35 Aufgaben, max. 14 h Instagram und 7 Tage 2 Liter. Prüfen, ob die Instagram-Stunden der Woche plausibel sind und der Bonus erst nach Sonntag 18 Uhr möglich ist.",
+      "size": 24287652,
+      "sha256": "4fabfbc6dea59ca59248783359b5b097ffbe20f94d1fa14e2a27224e71460059",
+      "stand": "2026-12-08T09:18",
+      "erledigt": "2026-12-08T09:31"
+    },
+    {
+      "id": 22,
+      "titel": "HR-33 Wasser-Widget: Trinken eintragen, Vitalität sehen und gießen",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/22",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-07T23:09",
+      "apk": null,
+      "testanfrage": "Lange auf den Startbildschirm drücken, Widgets, Himmelsranke Test – Wasser hinzufügen. Ein paar Mal + Glas und + Flasche tippen, dann Gießen: Zahlen im Widget und in der App (Trinken & Gießen, Vitalität) sollten übereinstimmen, auch wenn die App vorher geschlossen war.",
+      "size": 24286268,
+      "sha256": "a8c80d25800e9a77d2dbd0b409b6562050759f1e91f45520ca528deeadcafe39",
+      "stand": "2026-12-07T23:09",
+      "erledigt": "2026-12-07T23:26"
+    },
+    {
+      "id": 21,
+      "titel": "PR-Wächter: Windows-Aufgabe und IPv4-Verbindung",
+      "link": "https://bitbucket.org/rhoia/himmelsranke/pull-requests/21",
+      "art": "code",
+      "status": "uebernommen",
+      "erstellt": "2026-12-07T21:20",
+      "apk": null,
+      "testanfrage": "Erster echter Durchlauf: Kam diese Mitteilung an? Öffnet der Link den PR in Bitbucket, und lässt sich die Test-App installieren und starten? Danach in Bitbucket auf Approve tippen – nach spätestens 5 Minuten sollte der PR übernommen sein.",
+      "size": 24289909,
+      "sha256": "20a6aa89ac1e56c6b0dd25b026df5e15cb8894e6826dae90e960a29d9c0a1d45",
+      "stand": "2026-12-07T21:21",
+      "erledigt": "2026-12-07T22:06"
+    }
+  ]
+}
